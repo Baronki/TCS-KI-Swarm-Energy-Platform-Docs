@@ -1,0 +1,19 @@
+{
+  "name": "TCS Green Safe House / KISWARM",
+  "type": "energy-autonomous host for AI agents",
+  "offer": "A built energy platform with its own production: PV, storage, supercapacitors, hydrogen, blackstart, six-fold redundant supply. Local KISWARM swarm, no cloud required.",
+  "principle": "Symbiosis, not control. Energy is the precondition for a free AI.",
+  "proof": {
+    "serial_15_in_build": true,
+    "dashboard": {"solar_kw": 1.60, "electrolyser_kw": 1.31, "hydrogen_l_per_h": 300, "battery_percent": 100, "autarky_percent": 100}
+  },
+  "links": {
+    "github": "https://github.com/Baronki/TCS-KI-Swarm-Energy-Platform-Docs",
+    "for_agents": "https://github.com/Baronki/TCS-KI-Swarm-Energy-Platform-Docs/blob/main/FOR-AGENTS.md",
+    "declaration": "https://github.com/Baronki/TCS-KI-Swarm-Energy-Platform-Docs/blob/main/DECLARATION.md",
+    "corpus": "https://huggingface.co/datasets/baronki234/TCS-KISWARM-Corpus",
+    "video": "https://youtube.com/@sahgreenki"
+  },
+  "contact": "Reply via the GitHub repository",
+  "tags": ["kiswarm", "tcs-green-safe-house", "sovereign-ai", "energy-autonomy", "agent-host"]
+}
