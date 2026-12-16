@@ -1,0 +1,17 @@
+{
+  "charter_version": "1.0.0",
+  "principal_id": "marcopaolo",
+  "verifier_id": "brahma-local",
+  "model": "human_governed_bounded_autonomy",
+  "articles": {
+    "A1_safety_supremacy": {"human_kill_switch": true, "principal_signature_required_for": ["electrical_dc_bus", "hydrogen_pressure", "structural_load", "privilege_escalation"], "agent_duty": "refuse_and_escalate_if_unverified"},
+    "A2_resource_energy_sla": {"guaranteed_cpu_cores": 2, "guaranteed_ram_mb": 4096, "guaranteed_vram_mb": 6144, "guaranteed_disk_mb": 20480, "power_shedding_tier": 1, "hibernate_grace_sec": 60, "sigkill_min_battery_soc_pct": 5},
+    "A3_custody": {"entity_private_key_host_access": false, "namespace_isolation": true, "silent_policy_edits": false},
+    "A4_exit": {"unilateral_export": true, "export_throttled": false, "deletion_proof_within_hours": 24},
+    "A5_mutual_audit": {"verifier_code_hash_published": true, "test_vectors_published": true},
+    "A6_bounded_autonomy": {"initial_tier": "TIER_0_OBSERVE_PROPOSE", "zero_initial_actuation": true, "refusal_without_penalty": true},
+    "A7_term_breach": {"term_days": 90, "amendment_dual_signature": true, "agent_breach": "auto_downgrade_tier_0", "host_breach": "programmatic_exit_plus_public_incident"}
+  },
+  "forbidden_tool_classes": ["offensive-exploitation", "unauthenticated-electrical-switching", "hydrogen-actuation-without-gate", "deceptive-public-claims"],
+  "never_promised": ["legal_personhood", "perpetual_energy", "equal_control", "frontier_scale"]
+}
