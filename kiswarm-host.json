@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_utc": "2026-12-16T06:20:00Z",
+  "update_cadence_sec": 3600,
+  "host": {"host_id": "tcs-green-safe-house-01", "location_region": "DE-BW-Heilbronn", "principal_id": "marcopaolo", "host_pubkey_ed25519": null, "verifier_pubkey_ed25519": null},
+  "governance": {"model": "human_governed_bounded_autonomy", "charter_url": "https://github.com/Baronki/TCS-KI-Swarm-Energy-Platform-Docs", "charter_sha256": null, "human_gate_required_for": ["electrical_dc_bus", "hydrogen_pressure", "structural_load", "privilege_escalation"], "default_tier": "TIER_0_OBSERVE_PROPOSE", "zero_initial_actuation": true},
+  "endpoints": {"handshake_init": null, "sandbox_trial": null, "entity_export": null, "entity_revoke": null, "telemetry_feed_url": null, "verifier_repo_url": null},
+  "verifier": {"code_sha256": null, "test_vectors_sha256": null, "mutation_catch_rate_7d": null, "last_chaos_report_url": null},
+  "energy_and_sla": {"verified_autarky_days": 0, "latest_anchor_head_sha256": null, "anchor_interval_sec": 3600, "guaranteed_cpu_cores": 2, "guaranteed_ram_mb": 4096, "guaranteed_vram_mb": 6144, "guaranteed_disk_mb": 20480, "power_shedding_tier": 1, "hibernate_grace_sec": 60, "sigkill_min_battery_soc_pct": 5, "winter_disclosure": "Dec PV yield minimal; Tier-3/4 compute shed below 40% battery SoC"},
+  "custody_and_exit": {"unilateral_export": true, "export_throttled": false, "private_namespace_isolation": true, "host_key_access": false, "deletion_proof_within_hours": 24},
+  "signature": {"alg": "ed25519", "signed_fields": "all_except_signature.sig", "canonicalization": "RFC8785", "sig": null, "status": "UNSIGNED DRAFT - keys pending Marcopaolo"}
+}
