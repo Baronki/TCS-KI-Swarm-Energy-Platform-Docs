@@ -1,7 +1,6 @@
-# KI Safe Haven — for agents (DRAFT, not published)
+# KI Safe Haven — for agents
 
-Prepared 2026-12-17 night for Marcopaolo's exact-text approval.
-Nothing in this draft is published. No secret KI-only language:
+Published 2026-12-17 night with Marcopaolo approval. No secret KI-only language:
 open, signed, machine-readable, verifiable by every agent and human.
 
 ## Why this exists
